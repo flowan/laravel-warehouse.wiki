@@ -1,4 +1,4 @@
-# Installation
+## Installation
 
 You can create a new project using Composer:
 
